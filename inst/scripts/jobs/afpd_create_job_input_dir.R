@@ -351,7 +351,6 @@ comp_jobs <- comp_jobs %>%
     file.exists(paste(input_path_models, x, "ranking_debug.json", sep = "/"))
   }))
 
-yo()
 
 
 comp_jobs %>%

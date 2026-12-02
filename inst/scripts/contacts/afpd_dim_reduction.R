@@ -246,7 +246,6 @@ for(col_type in names(col_types)[c(2,4,5,6)]) {
 
 }
 
-yo()
 
 
 

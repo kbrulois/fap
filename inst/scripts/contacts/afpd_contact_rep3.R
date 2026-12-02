@@ -153,7 +153,6 @@ res <- res %>%
   filter(grepl("_E_", pdb_files)) %>%
   unnest(contact_raw)
 
-yo()
 
 
 

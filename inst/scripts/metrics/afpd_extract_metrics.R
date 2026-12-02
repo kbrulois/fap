@@ -88,7 +88,6 @@ end <- Sys.time()
 
 end - start
 
-yo()
 
 }
 
@@ -123,7 +122,6 @@ runs <- afpd_check_contacts(runs)
 
 table(runs[["contacts_good"]])
 
-yo()
 
 table(runs[["af_complete"]])
 
